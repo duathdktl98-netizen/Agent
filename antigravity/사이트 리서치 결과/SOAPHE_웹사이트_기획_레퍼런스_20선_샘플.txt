@@ -1,0 +1,41 @@
+================================================================================
+[SOAPHE] 웹사이트 기획 레퍼런스 20선 (초안/샘플)
+================================================================================
+* 분석/기획 프로젝트: SOAPHE 브랜드 웹사이트 UX/UI 디렉팅
+* 총 레퍼런스 수: 20개 브랜드 (샘플 추출)
+* 분류 구성:
+  - 1. 디자인 분류기준 (Design Focus): 7개
+  - 2. 사용성 적합한 기준 (Usability Focus): 7개
+  - 3. 디자인과 사용성 모두 충족하는 A-Cut (Comprehensive Benchmark): 6개
+
+--------------------------------------------------------------------------------
+1. 디자인 분류기준 (Design Priority - 7개)
+--------------------------------------------------------------------------------
+01. Soho Skin - https://sohoskin.com
+02. CAP Beauty - https://capbeauty.com
+03. Plenaire - https://plenaire.co
+04. Plum Brilliance - https://plumbrilliance.com
+05. Herbivore Botanicals - https://herbivorebotanicals.com
+06. Diptyque Paris - https://diptyqueparis.com
+07. Matiere Premiere - https://matiere-premiere.com
+
+--------------------------------------------------------------------------------
+2. 사용성 적합한 기준 (Usability Priority - 7개)
+--------------------------------------------------------------------------------
+01. Pai Skincare - https://paiskincare.com
+02. Current State of Beauty - https://currentstateofbeauty.com
+03. Eadem - https://eadem.co
+04. Indie Lee - https://indielee.com
+05. Credo Beauty - https://credobeauty.com
+06. Niche Beauty - https://niche-beauty.com
+07. Kora Organics - https://koraorganics.com
+
+--------------------------------------------------------------------------------
+3. 디자인과 사용성 모두 충족하는 A-Cut (A-Cut Benchmark - 6개)
+--------------------------------------------------------------------------------
+01. Byebyebad - https://byebyebad.com
+02. Glossier - https://glossier.com
+03. Le Labo Fragrances - https://lelabofragrances.com
+04. Santa Maria Novella - https://smnovella.com
+05. Henné Organics - https://henneorganics.com
+06. Ranavat - https://ranavat.com
